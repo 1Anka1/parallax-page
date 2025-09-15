@@ -1,0 +1,69 @@
+.parallaxContentLayer {
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background-color: #050505;
+}
+
+.layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.layerHeader {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  gap: 40px;
+  color: var(--text, #fff);
+  text-shadow: 0 0 15px #c0a432;
+  text-align: center;
+}
+
+.layersCaption {
+  font-size: 25px;
+  letter-spacing: calc(var(--index, 20px) / 3.5);
+  margin-top: calc(var(--index, 20px) * -1.5);
+}
+
+.layersTitle {
+  font-size: calc(var(--index, 20px) * 3);
+  letter-spacing: calc(var(--index, 20px) / 2.25);
+}
+
+.layerBase {
+  z-index: 0;
+}
+
+.layerMiddle {
+  z-index: 2;
+}
+
+.layerFront {
+  z-index: 3;
+}
+
+.layerDungeon {
+  z-index: 2;
+}
+
+.layerGround {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 4;
+  bottom: -20px;
+  background-size: cover;
+  background-repeat: repeat-x;
+}
+
+.copy {
+  z-index: 10;
+  color: var(--text, #fff);
+}

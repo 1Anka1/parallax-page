@@ -1,0 +1,9 @@
+.firefly {
+  position: absolute;
+  pointer-events: none;
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-image: url('../../assets/img/firefly.png');
+}
